@@ -1,0 +1,28 @@
+.x{
+ background-color:rgb(75, 192, 231);
+
+    display: flex;
+    flex-direction: row;
+    gap: 5vw;
+    width: 20vw;
+    height: 20vh;
+    overflow-x: auto;
+    overflow-y: hidden;
+    align-items: center;
+}
+.x li{
+    list-style: none;
+    color: white;
+    padding: 5vw;
+}
+.line{
+    border-left: 1px solid white;
+    height: 15vh;
+}
+.y{
+    background-color: rgb(247, 247, 176);
+    width: 23vw;
+    height: 20vh;
+    overflow-x: hidden;
+    overflow-y: scroll;
+}

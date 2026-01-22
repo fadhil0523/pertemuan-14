@@ -1,0 +1,38 @@
+.hidden{
+    background-color: red;
+    overflow: hidden;
+    width: 200px;
+    height: 50px;
+    padding: 20px;
+}
+.scroll{
+    background-color: blue;
+    overflow: scroll;
+    width: 200px;
+    height: 50px;
+    padding: 20px;
+}
+.auto{
+    background-color: green;
+    overflow: auto;
+    width: 200px;
+    height: 50px;
+    padding: 20px;
+}
+.overflow-x{
+    background-color: yellow;
+    overflow-x: auto;
+    overflow-y: hidden;
+    width: 200px;
+    height: 50px;
+    padding: 20px;
+    white-space: nowrap;
+}
+.overflow-y{
+    background-color: grey;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    width: 200px;
+    height: 50px;
+    padding: 20px;
+}
